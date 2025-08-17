@@ -1,0 +1,268 @@
+@font-face {
+    font-family:'gil' ;
+    src: url(./fonts/Gilroy-Light.woff2);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: gil;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+#main{
+    height: 100vh;
+    width: 100vw;
+    /* background-color: red; */
+    display: flex;
+    justify-content: space-between;
+    padding: 8.4vw 6.3vw;
+}
+#left{
+    width: 48%;
+    height: 100%;
+    /* background-color: blue; */
+    margin-top: 3.6vw;
+    margin-left: 0.7vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+#left h1{
+    font-size: 10vw;
+    line-height: 9vw;
+}
+#bottom{
+    width: 100%;
+    height: 28vh;
+    /* background-color: gold; */
+}
+#color{
+    width: fit-content;
+    /* background-color: chocolate; */
+    display: flex;
+    padding: 0.37vw 0.7vw;
+    border-radius: 2vw;
+    border: 0.1vw solid black;
+    margin-top: 0.7vw;
+}
+#color h3{
+    font-size: 1.4vw;
+    padding-right: 1vw;
+}
+#box1{
+    width: 1.3vw;
+    height: 1.3vw;
+    background-color: aqua;
+    border-radius: 1vw;
+}
+#box2{
+    width: 1.3vw;
+    height: 1.3vw;
+    background-color: crimson;
+    border-radius: 1vw;
+    margin-left: 0.2vw;
+}
+#bottom h4{
+    font-size: 2vw;
+    margin-top: 3.4vw;
+}
+#bottom p{
+    font-size: 1.3vw;
+    width: 70%;
+    margin-top: 1.5vw;
+    color: rgba(0, 0, 0, 0.736);
+}
+#right{
+    width: 35%;
+    height: 100%;
+    /* background-color: green; */
+    margin-top: 8vw;
+    margin-right: 10vw;
+    position: relative;
+}
+#top{
+    width: 100%;
+    height: 9%;
+    /* background-color: rgb(210, 30, 156); */
+    display: flex;
+    gap: 16.9vw;
+    align-items: center;
+}
+#top h4{
+    font-size: 1.8vw;
+}
+#top h5{
+    font-size: 1.2vw;
+    margin-left: vw;
+}
+#top h5 i{
+    color: gold;
+}
+#image{
+    width: 100%;
+    height: 92%;
+    background-color: brown;
+    background-image: url(https://images.unsplash.com/photo-1650608396908-d60f4eea95c5?q=80&w=1064&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    background-size: cover;
+}
+#gola{
+    width: 11vw;
+    height: 11vw;
+    background-color: black;
+    border-radius: 5.5vw;
+    position: absolute;
+    top:20%;
+    right: -19%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#gola h5{
+    color: #fffffff7;
+    font-size: 1.8vw;
+    font-weight: 500;
+}
+#last{
+    position: absolute;
+    rotate: -90deg;
+    bottom: 22%;
+    left: -37%;
+}
+#last h4{
+    font-size: 2.5vw;
+    font-weight: 400;
+}
+@media (max-width:600px) {
+    #main{
+    height: 100vh;
+    width: 100vw;
+    /* background-color: red; */
+    display: flex;
+    flex-direction: column;
+    /* justify-content: start; */
+    padding:2vh 4vh;
+}
+#left{
+    width: 100%;
+    height: 38%;
+    /* background-color: blue; */
+    /* margin-top: 2.5vw; */
+    /* margin-left: 3vw; */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 7vw;
+}
+#left h1{
+    font-size: 19vw;
+    line-height: 16.2vw;
+}
+#bottom{
+    width: 100%;
+    height:45%;
+    /* background-color: gold; */
+}
+#color{
+    width: fit-content;
+    /* background-color: chocolate; */
+    display: flex;
+    align-items: center;
+    padding: 0.6vw 0.9vw;
+    border-radius: 3vw;
+    border: 0.1vw solid black;
+    /* margin-top: 0.7vw; */
+}
+#color h3{
+    font-size: 2.7vw;
+    padding-right: 1.7vw;
+}
+#box1{
+    width: 2.4vw;
+    height: 2.4vw;
+    background-color: aqua;
+    border-radius: 1.2vw;
+    margin-top: 0.3vw;
+}
+#box2{
+    width: 2.4vw;
+    height: 2.4vw;
+    background-color: crimson;
+    border-radius: 1.2vw;
+    margin-top: 0.3vw;
+    margin-left: 0.4vw;
+}
+#bottom h4{
+    font-size: 3.5vw;
+    /* margin-top: 3.4vw; */
+}
+#bottom p{
+    font-size: 2.4vw;
+    width: 87%;
+    margin-top: 2vw;
+    color: rgba(0, 0, 0, 0.736);
+}
+#right{
+    width: 100%;
+    height: 60%;
+    /* background-color: green; */
+    /* margin-right: 10vw; */
+    position: relative;
+    display: flex;
+    flex-direction: column-reverse;
+}
+#top{
+    width: 100%;
+    height: 7%;
+    /* background-color: rgb(210, 30, 156); */
+    display: flex;
+    gap: 42vw;
+    align-items: center;
+}
+#top h4{
+    font-size: 4.4vw;
+}
+#top h5{
+    font-size: 3.5vw;
+}
+#top h5 i{
+    color: gold;
+}
+#image{
+    width: 100%;
+    background-color: brown;
+    background-image: url(https://images.unsplash.com/photo-1650608396908-d60f4eea95c5?q=80&w=1064&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    background-size: cover;
+    background-position: center;
+}
+#gola{
+    width: 24vw;
+    height: 24vw;
+    background-color: black;
+    border-radius: 50%;
+    position: absolute;
+    top:-5%;
+    right: -7%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#gola h5{
+    color: #fffffff7;
+    font-size: 3.5vw;
+    font-weight: 500;
+}
+#last{
+    position: absolute;
+    rotate: 0deg;
+    top: -6.7%;
+    left: 0%;
+}
+#last h4{
+    font-size: 7vw;
+    font-weight: 400;
+}
+
+}
